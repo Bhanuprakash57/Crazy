@@ -6,7 +6,9 @@ const WHATSAPP_NUMBER = "919247456113";
 function waURL(msg) {
   var text =
     "Hello Crazy Calories team! \n" +
-    "I found you on your website and I'd love to order. \n\n" 
+    "I found you on your website and I'd love to order. \n\n"+
+    "My order:\n" + (msg || "I would like to know more about your oats bowls and plans.") + "\n\n" +
+    "chosse time(Morning 6:30–10:30 AM): \n\n" 
     /*"Step 1 – My order:\n" + (msg || "I would like to know more about your oats bowls and plans.") + "\n\n" +
     "Step 2 – My name:\n\n" +
     "Step 3 – My area in Tirupati:\n\n" +
